@@ -12,6 +12,6 @@ class Solution:
             maxLen=max(len1,len2)
             if maxLen>end-strt:
                 strt=i-(maxLen-1)//2
-                end=i+maxLen//2
+                end=strt+maxLen-1
         # print(strt,end)
         return s[strt:end+1]
